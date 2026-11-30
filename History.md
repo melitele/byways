@@ -1,4 +1,16 @@
 
+2.6.6 / 2026-11-30
+==================
+
+ * add Hole in the Rock Scenic Backway
+ * add Smoky Mountain Road Scenic Backway
+ * add La Sal Mountain Loop Road Scenic Backway
+ * update Utah byways
+ * update Historic US 80
+ * update Wyoming byways
+ * update Mesa Falls Scenic Byway
+ * update Colorado byways
+
 2.6.5 / 2026-11-02
 ==================
 
