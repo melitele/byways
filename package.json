@@ -30,7 +30,7 @@
     "swipe": "^1.7.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.3.14"
+    "@biomejs/biome": "2.3.14"
   },
   "resolutions": {
     "debug": "~4"
