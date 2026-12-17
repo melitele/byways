@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  debug: ~4
-
 importers:
 
   .:
@@ -55,7 +52,7 @@ importers:
         version: 1.7.7
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.3.14
+        specifier: 2.4.2
         version: 2.4.2
 
 packages:
