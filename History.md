@@ -1,4 +1,12 @@
 
+2.6.7 / 2026-12-21
+==================
+
+ * add I-70 Mountain Corridor
+ * update Mountains to Sound Greenway Scenic Byway
+ * mark Interstate 26 Scenic Highway as Interstate Scenic Highway
+ * organization for Silver Thread Scenic Byway
+
 2.6.6 / 2026-11-30
 ==================
 

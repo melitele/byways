@@ -1,6 +1,6 @@
 {
   "name": "byways",
-  "version": "2.6.6",
+  "version": "2.6.7",
   "description": "Content of the closed `byways.org` website hosted at [scenicbyways.info]",
   "type": "module",
   "scripts": {
