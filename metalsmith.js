@@ -29,6 +29,7 @@ const locals = {
     'BLM Back Country Byway': '#007BFF',
     'State Scenic Byway': '#E3BE16',
     'State Scenic Backway': '#7F7F7F',
+    'Scenic Interstate Highway': '#7F7F7F',
     'Other Scenic Road': '#7F7F7F'
   },
   package: packageJson
@@ -144,6 +145,7 @@ function collectDesignations(_files, metalsmith) {
     names.push(`${name} State Scenic Backway`);
     locals.colors[`${name} State Scenic Backway`] = locals.colors['State Scenic Backway'];
   });
+  names.push('Scenic Interstate Highway');
   names.push('Other Scenic Road');
 
   metadata.designations = bywaysByDesignation(metadata.byways, names);
