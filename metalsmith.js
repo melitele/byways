@@ -27,6 +27,7 @@ const locals = {
     'National Parkway': '#955A32',
     'Park Scenic Drive': '#955A32',
     'BLM Back Country Byway': '#007BFF',
+    'Navajo Nation Scenic Byway': '#7F7F7F',
     'State Scenic Byway': '#E3BE16',
     'State Scenic Backway': '#7F7F7F',
     'Scenic Interstate Highway': '#7F7F7F',
@@ -97,7 +98,8 @@ const names = [
   'National Parkway',
   'Park Scenic Drive',
   'National Forest Scenic Byway',
-  'BLM Back Country Byway'
+  'BLM Back Country Byway',
+  'Navajo Nation Scenic Byway'
 ];
 
 function collectDesignations(_files, metalsmith) {
