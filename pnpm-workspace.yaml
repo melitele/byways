@@ -1,2 +1,2 @@
-onlyBuiltDependencies:
-  - "@metalsmith/layouts"
+allowBuilds:
+  esbuild: false

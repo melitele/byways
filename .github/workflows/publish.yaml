@@ -9,26 +9,22 @@ permissions:
   id-token: write # Required for OIDC
   contents: read
 
+env:
+  TEST_REPORTER: tap
+
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-
-      - uses: pnpm/action-setup@v4
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
         with:
-          version: 10
+          version: 12
           run_install: true
-
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 'lts/*'
           registry-url: 'https://registry.npmjs.org'
-          cache: 'pnpm'
-
-      # Ensure npm 11.5.1 or later is installed
-      - name: update npm
-        run: npm install -g npm@latest
-
+          cache: pnpm
       - run: make check
       - run: npm publish
